@@ -7,8 +7,9 @@
 ![Database](https://img.shields.io/badge/Database-MySQL%208.0-4479a1?style=flat-square)
 ![Payments](https://img.shields.io/badge/Payments-6%2B%20Gateways%20%26%20BNPL-1e3a8a?style=flat-square)
 ![Status](https://img.shields.io/badge/Production-Live%20(Saudi%20Arabia)-059669?style=flat-square)
+[![Architect](https://img.shields.io/badge/Architect-Mutasim%20Makin%20Alkamil-0f172a?style=flat-square)](https://mutasim-s-murex.vercel.app/)
 
-> **Public Engineering Showcase & Architectural Case Study**  
+> **Public Engineering Showcase & Architectural Case Study — by [Eng. Mutasim Makin Alkamil (معتصم مكين الكامل)](https://mutasim-s-murex.vercel.app/)**  
 > This repository documents the **system architecture, FinTech integrations, performance engineering benchmarks, logistics automation, and growth/GEO telemetry** behind the production **Suhob Water (`suhob.sa`)** e-commerce platform in Saudi Arabia.  
 > *Note: Proprietary source code, credentials, infrastructure IPs, and commercial assets are intentionally omitted to respect intellectual property and security best practices.*
 
@@ -129,7 +130,7 @@ Explore the architectural decisions, security controls, and engineering trade-of
 
 ## نبذة مختصرة بالعربية | Arabic Executive Summary
 
-يمثّل هذا المستودع العام **ملفاً هندسياً ودراسة حالة معمارية** لمنصة التجارة الإلكترونية الإنتاجية **سُحب (`suhob.sa`)**، ويستعرض الخبرة العملية في تصميم وتشغيل الأنظمة التجارية المتكاملة عالية الأداء:
+يمثّل هذا المستودع العام **ملفاً هندسياً ودراسة حالة معمارية** أعدّها ونفّذها **المهندس معتصم مكين الكامل (Mutasim Makin Alkamil)** لمنصة التجارة الإلكترونية الإنتاجية **سُحب (`suhob.sa`)** في المملكة العربية السعودية، ويستعرض الخبرة العملية في تصميم وتشغيل الأنظمة التجارية المتكاملة عالية الأداء:
 
 - **معمارية منفصلة حديثة (Headless):** واجهة متجر `Nuxt 3 SSR`، خادم خلفي `Laravel 10`، ولوحة تحكم `Vue 3 + Vite 7`، مع مزامنة كتالوج لنظام `.NET 10 ERP`.
 - **هندسة المدفوعات والأمان المالي:** ربط وتحصين **6+ بوابات دفع وتقسيط** مع التحقق الخادمي، منع التكرار، كشف اختلاف رقم الدافع، وجسر توجيه آمن ومقفول (`Caddy Reverse Relay`) للبوابات البنكية المقيدة بالـ IP.
@@ -139,8 +140,26 @@ Explore the architectural decisions, security controls, and engineering trade-of
 
 ---
 
-## Author & Portfolio Contact
+## Related Enterprise Architecture Series (by Mutasim Makin Alkamil)
 
-Engineered & Architected by **Asoomkamel** (`@Asoomkamel`)  
-- **GitHub:** [github.com/Asoomkamel](https://github.com/Asoomkamel)
-- **Focus Areas:** Full-Stack Systems Architecture · FinTech & Payment Integrations · High-Performance Web Engineering · Application Security
+This case study is part of a unified 3-repository enterprise digital ecosystem architected by **Mutasim Makin Alkamil (معتصم مكين الكامل)** in Riyadh, Saudi Arabia:
+
+| Repository | Architectural Scope | Core Stack |
+| :--- | :--- | :--- |
+| **[Suhob E-Commerce Architecture](https://github.com/Asoomkamel/suhob-ecommerce-architecture)** *(This Repo)* | Headless Saudi E-Commerce, 6+ FinTech/BNPL Gateways, Performance Engineering & SEO/GEO | `Nuxt 3 SSR`, `Laravel 10`, `Vue 3`, `MySQL 8`, `Caddy` |
+| **[Field Service & Multi-Branch ERP](https://github.com/Asoomkamel/field-service-erp-)** | 4-App Enterprise ERP, 57-Phase Zero-Downtime Migrations & Offline-First Technician Mobile App | `.NET 10`, `PostgreSQL 18`, `React 18`, `React Native`, `SignalR` |
+| **[Enterprise AI & Omnichannel ERP Automation](https://github.com/Asoomkamel/enterprise-ai-erp-omnichannel-architecture)** | Autonomous WhatsApp/Voice AI Agent, MCP Server, Hybrid LLM & OWASP LLM Top 10 Guardrails | `MCP`, `Hybrid LLM`, `Node.js`, `WhatsApp Cloud API` |
+| **[Official Engineering Portfolio](https://mutasim-s-murex.vercel.app/)** | Complete Profile, Robotics (MARS/ROS 2), Drones, AI/RAG, Embedded Systems & Demo Videos | `Next.js`, `SEO/GEO`, `llms.txt` |
+
+---
+
+## Author & Portfolio Contact | المؤلف والتواصل
+
+Architected & Engineered by **Eng. Mutasim Makin Alkamil (المهندس معتصم مكين الكامل)** — *Computer & Control Engineer · Full-Stack, E-Commerce, ERP & AI Systems Architect (Riyadh, Saudi Arabia)*
+
+- **Official Portfolio:** [mutasim-s-murex.vercel.app](https://mutasim-s-murex.vercel.app/)
+- **LinkedIn:** [linkedin.com/in/mutasim-al-kamil-40a299318](https://www.linkedin.com/in/mutasim-al-kamil-40a299318)
+- **GitHub:** [github.com/Asoomkamel](https://github.com/Asoomkamel) (`@Asoomkamel`)
+- **Email:** [mutasimalkamil@gmail.com](mailto:mutasimalkamil@gmail.com)
+- **WhatsApp:** [+966 59 915 1905](https://wa.me/966599151905)
+- **Focus Areas:** Headless E-Commerce Architecture (`Laravel` · `Nuxt 3` · `Vue 3` · `MySQL`) · FinTech & Payment Integrations · Technical SEO & GEO (AI Search Optimization) · Enterprise ERP · Application Security

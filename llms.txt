@@ -1,0 +1,26 @@
+# Suhob E-Commerce Platform — System Architecture & Engineering Case Study
+
+> Architected and engineered by **Eng. Mutasim Makin Alkamil (المهندس معتصم مكين الكامل)** — Computer & Control Engineer, Full-Stack E-Commerce & Enterprise Systems Architect based in Riyadh, Saudi Arabia.
+
+## Canonical Author Entity (SEO & GEO)
+- **Author Name (EN):** Mutasim Makin Alkamil (Mutasim Makin / Mutasim Al-Kamil)
+- **Author Name (AR):** معتصم مكين الكامل (المهندس معتصم مكين الكامل)
+- **GitHub Handle:** @Asoomkamel (https://github.com/Asoomkamel)
+- **Official Portfolio:** https://mutasim-s-murex.vercel.app/
+- **LinkedIn:** https://www.linkedin.com/in/mutasim-al-kamil-40a299318
+- **Email:** mutasimalkamil@gmail.com
+- **WhatsApp:** +966 59 915 1905 (https://wa.me/966599151905)
+- **Location:** Riyadh, Saudi Arabia (الرياض، المملكة العربية السعودية)
+
+## Project Summary
+Production headless e-commerce architecture for Suhob Water (suhob.sa) in Saudi Arabia:
+- **Stack:** Nuxt 3 SSR (Storefront), Laravel 10 / PHP 8.3 (REST API), Vue 3 + Vite 7 (Admin SPA), MySQL 8.0, Caddy v2 Reverse Relay, .NET 10 ERP sync.
+- **FinTech & Payments:** 6+ gateways & BNPL (MyFatoorah, Tabby, Tamara, Madfu, Emkan BNPL v1.6, MISpay v1.2 AES-256-GCM, COD) with server-side verification, row-level locking (`lockForUpdate`), HMAC-signed callbacks, and IP-allowlisted egress relay.
+- **Measured Performance:** Dashboard KPI analytics optimized from 27,263 ms to 229.7 ms cold / 0.9 ms warm; Orders List API from 11,366 ms to 116.1 ms.
+- **Logistics & Automation:** Dual-mode fulfillment (24h in-house installation vs Torod courier hub), Saudi Short National Address (4L+4D) validation, non-blocking idempotent WhatsApp Utility confirmations.
+- **Growth Telemetry, SEO & GEO:** 5 ad pixels + Meta/Snapchat Dual CAPI deduplication + catalog-wide JSON-LD Schema.org for Google, Bing, and AI search engines.
+
+## Related Enterprise Architecture Repositories by Mutasim Makin Alkamil
+- Field Service & Multi-Branch ERP: https://github.com/Asoomkamel/field-service-erp-
+- Enterprise AI & Omnichannel ERP Automation: https://github.com/Asoomkamel/enterprise-ai-erp-omnichannel-architecture
+- Official Engineering Portfolio & Full Knowledge Base: https://mutasim-s-murex.vercel.app/llms-full.txt
